@@ -1,0 +1,14 @@
+strong{
+    /* text-decoration: none;
+    text-decoration: underline;
+    text-decoration: line-through;
+    text-decoration: overline; */
+
+    /* text-decoration: overline line-through; */
+    text-decoration: underline dotted 10px red;
+}
+.line{
+    text-indent:30px;
+    text-indent:-10px;
+    text-transform: lowercase;
+}

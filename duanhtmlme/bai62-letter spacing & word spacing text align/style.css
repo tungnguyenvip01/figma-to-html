@@ -1,0 +1,14 @@
+body{
+    
+}
+p{
+    /* letter-spacing: 2px; */
+    /* word-spacing: 20px; */
+    /* text-align: justify; */
+    text-align: right;
+
+}
+.home{
+    text-align: center;
+    display: block;
+}

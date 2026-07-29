@@ -1,0 +1,9 @@
+.box{
+    height: 100vh;
+    background-image: url(./bg/tuyet.png),  url(./bg/adachi-rei.png);
+    /* background-image: none; */
+    background-repeat: no-repeat; /* Không lặp lại hình nền */
+    background-repeat: repeat; /* Lặp lại hình nền theo cả chiều ngang và chiều dọc */
+    background-repeat: repeat-x;/* Lặp lại hình nền theo chiều ngang */
+    background-repeat: repeat-y;/* Lặp lại hình nền theo chiều dọc */
+}

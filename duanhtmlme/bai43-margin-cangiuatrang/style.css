@@ -1,0 +1,20 @@
+body{
+    background-color: orange;
+}
+
+.container h1{
+    font-size: 60px;
+}
+.container p{
+    font-size: 25px;
+    line-height: 1.9;
+}
+.container img{
+    max-width: 600px;
+}
+.container{
+    margin: 0 auto;
+   
+    width: 900px;
+    background-color: aqua;
+}

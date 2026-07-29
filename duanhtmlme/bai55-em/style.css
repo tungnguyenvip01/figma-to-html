@@ -1,0 +1,11 @@
+/* 1.thẻ cha và con không có font size -> lấy theo font-size root(HTML) */
+.parent{
+    font-size: 10px;
+}
+.child{
+    /* font-size: 30px;  */
+    font-size: 2em;
+    width:2em;
+    height: 2em;
+    background-color: pink;
+}

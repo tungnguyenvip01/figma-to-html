@@ -1,0 +1,29 @@
+h1{
+    /* color: rgb(255, 0, 0); */
+    /* color: rgba(255, 0, 0, 0.8); */
+    /* color: rgba(255 0 0 / 0.8);
+    background-color: aqua; */
+
+    color: #ffff00;
+    color:#c2d;
+    color: deeppink;
+}
+
+.box{
+    margin-left: 20px;
+    width: 200px;
+    height: 200px;
+    color: magenta;
+    /* background-color: currentColor; */
+    outline: 5px solid currentColor;
+    outline-offset: 5px;
+}
+
+.box_child{
+    width: 50px;
+    height: 50px;
+    background-color: currentColor;
+}
+
+
+

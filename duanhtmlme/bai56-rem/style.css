@@ -1,0 +1,27 @@
+
+.parent{
+    font-size: 10px;
+}
+html{
+  font-size: 62.5%;
+}
+h1{
+    font-size: 4.4rem;
+}
+p{
+    font-size: 2.53rem;
+}
+.child{
+    /* font-size: 30px;  */
+    font-size: 2rem;
+    width:2rem;
+    height: 2rem;
+    background-color: pink;
+    border: 0.2rem solid red;
+}
+
+.box{
+    width: 22rem;
+    height: 18rem;
+    background-color: blue;
+}

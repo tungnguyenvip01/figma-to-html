@@ -1,0 +1,15 @@
+body{
+    background-color: aqua;
+}
+.box{
+    width: 200px;
+    height: 200px;
+    color: yellow;
+    background-color: red;
+    /* background-color: rgb(255, 0, 0); dùng tên màu*/
+    background-color: #ccc; /* dùng mã màu hex */
+    background-color: currentColor; /* dùng màu hiện tại của text */
+    margin: 45px;
+    padding: 20px;
+    border: 20px dotted blue;
+}

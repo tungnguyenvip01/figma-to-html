@@ -1,0 +1,32 @@
+.box{
+    width:200px;
+    height:200px;
+    background-color: blue;
+    overflow: auto;
+    overscroll-behavior: contain;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #ca2626;
+  border-radius: 15px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 20px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #db20a6;
+}
+
+/* :: đây là chọn tất cả các thanh cuộn của trình duyệt */
+/* chỉ muốn chọn thanh cuộn của box thì thêm .box::-webkit-scrollbar */

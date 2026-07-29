@@ -1,0 +1,47 @@
+.box{
+    width: 200px;
+    height: 200px;
+    border: 10px solid red;
+}.box1{
+    margin-bottom: 50px;
+}
+.box2{
+    margin-top: 100px;
+}
+
+.item{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+    border: 10px solid red;
+}
+.item1{
+   margin-left: 100px;
+   margin-right: 30px;
+}
+.item2{
+   margin-right: 40px;
+   margin-left: 100px;
+}
+.box_parent{
+    background-color: pink;
+    height: 200px;
+    margin-top: 120px;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    flex-direction: column;
+
+}
+.box_child{
+    background-color: aqua;
+    width: 15%;
+    margin-top: 100px;
+    margin-left: 100px;
+    margin-right: 10000px; 
+    /* không thể cách được do là thẻ con của box_parent */
+}
+
+body{
+
+}

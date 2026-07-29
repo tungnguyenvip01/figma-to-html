@@ -1,0 +1,14 @@
+.top:not(:first-of-type){
+    background-color: yellow;
+}
+*{
+    color: red;
+}
+.top{
+    color: blue !important;
+}
+#top2{
+    color: green;
+}
+
+

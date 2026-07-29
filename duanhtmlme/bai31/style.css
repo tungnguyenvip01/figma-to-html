@@ -1,0 +1,7 @@
+/* đứng sát nagy sau*/
+h1+h2{
+    color: red;
+}
+div ~ div{
+    color: blue;
+}

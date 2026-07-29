@@ -1,0 +1,10 @@
+.box{
+    background-color: aqua;
+
+}.parent {
+    /* font-size: 60px; (đang bị chú thích) */
+}
+
+.line1 {
+    font-size: 500%;
+}

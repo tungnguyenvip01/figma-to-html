@@ -1,0 +1,14 @@
+h1{
+    width: 200px;
+    white-space: nowrap;
+    background-color: pink;
+    overflow: hidden; /* Ẩn phần tràn ra ngoài */
+    text-overflow: ellipsis; /* Thêm dấu "..." khi tràn */
+}
+h2{
+    background-color: lightcyan;
+    overflow: hidden; /* Ẩn phần tràn ra ngoài */
+    -webkit-line-clamp: 2; /* Giới hạn số dòng hiển thị */
+    -webkit-box-orient: vertical; /* Đặt hướng hiển thị là dọc */
+    display: -webkit-box; /* Sử dụng flexbox để hiển thị */
+}

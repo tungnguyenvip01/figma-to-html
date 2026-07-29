@@ -1,0 +1,12 @@
+.box{
+    width: 500px;    /* 630px */
+    height: 500px;    /*480px */
+    border: 4px dotted red;
+    background-image: url(./bg/cun.jpg);
+    background-size: contain; /* Chỉnh kích thước hình nền */
+    background-size: cover; /* Chỉnh kích thước hình nền */
+    background-size: 200px;
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    
+}

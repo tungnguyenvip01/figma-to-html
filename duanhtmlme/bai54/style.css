@@ -1,0 +1,11 @@
+.parent {
+    width: 80vw;    /* Chiếm 80% chiều rộng màn hình */
+    height: 80vh;   /* Chiếm 80% chiều cao màn hình */
+    background-color: yellow;
+}
+
+.child {
+    width: 50vw;    /* Chiếm 50% chiều rộng màn hình */
+    height: 50vh;   /* Chiếm 50% chiều cao màn hình */
+    background-color: violet;
+}

@@ -1,0 +1,10 @@
+li{
+    list-style-type: none;
+    margin-top: 5px;
+}
+.fa-brands,.fa-solid{
+    color: red;
+}
+.fa-square-facebook{
+    color: blue;
+}

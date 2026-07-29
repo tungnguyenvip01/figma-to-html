@@ -1,0 +1,17 @@
+h1{
+    margin: 40px;
+/* text shadow: ngang, dọc, blur, màu  "thứ tự lần lượt"*/
+    text-shadow: 120px 20px 1px rgba(0, 0, 0, 0.56);
+}
+.box{
+    width: 300px;
+    height: 200px;
+    background-color: royalblue;
+    overflow: visible;
+    overflow: scroll;
+    overflow: hidden;
+    overflow: auto;
+}
+p{
+    
+}

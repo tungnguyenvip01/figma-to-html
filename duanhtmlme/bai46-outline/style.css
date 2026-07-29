@@ -1,0 +1,8 @@
+.box1 {
+    width: 200px;
+    height: 200px;
+    border: 10px solid red;    /* Viền màu đỏ */
+    outline: 20px solid blue;  /* Đường outline màu xanh bên ngoài border */
+    outline-offset: 10px;      /* Khoảng cách giữa border và outline */
+    margin: 40px;              /* Khoảng cách bên ngoài cái hộp */
+}
